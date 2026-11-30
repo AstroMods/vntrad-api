@@ -1,4 +1,4 @@
-const BACKEND = "https://broadcast.vyrixhosting.tech";
+const BACKEND = "https://radio-api.vyrixhosting.tech";
 
 const ALLOWED_ORIGINS = new Set([
   "https://vantixradio.online",
